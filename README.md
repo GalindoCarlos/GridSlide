@@ -1,6 +1,6 @@
 # GridSlide
 ## Project is still under development
-This is a simple sliding puzzle game, inspired partially be the Windows Vista/7 Picture Puzzle Gadget.
+This is a simple sliding puzzle game, inspired partially by the Windows Vista/7 Picture Puzzle Gadget.
 
 The current state of the project simply showcases a 450px x 450px image divided into 9 parts.
 
